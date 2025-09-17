@@ -1,0 +1,28 @@
+# Binaries for the current project
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go build cache
+/pkg/
+/bin/
+
+# IDE-specific files (e.g., VS Code, GoLand)
+.vscode/
+.idea/
+
+# Dependency management
+vendor/
+
+# Test-related files
+*.test
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# MyID access token file
+public/file.json
